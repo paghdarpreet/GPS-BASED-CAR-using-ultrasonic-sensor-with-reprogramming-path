@@ -1,1 +1,1 @@
-# GPS-BASED-CAR-using-ultrasonic-sensor-with-reprogramming-path
+# Arduino-Based Omnidirectional Robot: Ultrasonic Sensing for Dynamic Path Replanning.
