@@ -50,7 +50,3 @@ flowchart TD
 
 ## Future Scope
 Bluetooth or Wi-Fi control, more sensors and GPS waypoint navigation.
-
-## Author
-Paghadar Preet, ICT Engineering, Marwadi University
-Guide: Prof. Vishal Solanki
